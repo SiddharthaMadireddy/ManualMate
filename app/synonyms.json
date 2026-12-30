@@ -1,0 +1,21 @@
+{
+  "boot": ["luggage compartment", "cargo", "luggage"],
+  "luggage compartment": ["boot", "cargo", "luggage"],
+  "cargo": ["boot", "luggage compartment", "luggage"],
+  "luggage": ["boot", "luggage compartment", "cargo"],
+  "fuel type": ["fuel recommendation", "petrol", "octane", "fuel"],
+  "fuel recommendation": ["fuel type", "petrol", "octane", "fuel"],
+  "petrol": ["fuel", "fuel recommendation", "octane", "unleaded"],
+  "octane": ["fuel", "petrol", "fuel recommendation", "ron"],
+  "tyre": ["tire"],
+  "tire": ["tyre"],
+  "tyre pressure": ["tyre pressures", "inflation pressure", "tyre inspection"],
+  "tyre pressures": ["tyre pressure", "inflation pressure"],
+  "engine oil": ["oil", "engine oil level"],
+  "oil": ["engine oil", "engine oil level"],
+  "flat tyre": ["flat tire", "changing wheels", "tyre changing", "jack"],
+  "flat tire": ["flat tyre", "changing wheels", "tyre changing", "jack"],
+  "changing wheels": ["changing a wheel", "flat tyre", "jack", "jacking instructions"],
+  "jacking instructions": ["changing wheels", "jack", "emergency service"],
+  "resale price": ["resale value", "warranty", "specifications"]
+}

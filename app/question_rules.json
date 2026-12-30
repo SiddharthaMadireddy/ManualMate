@@ -1,0 +1,54 @@
+{
+  "filler_words": [
+    "a", "an", "the", "is", "are", "was", "were", "be", "been", "being",
+    "do", "does", "did", "have", "has", "had", "can", "could", "would",
+    "should", "may", "might", "must", "will", "to", "of", "in", "for",
+    "on", "at", "by", "from", "with", "about", "into", "through",
+    "me", "my", "we", "our", "you", "your", "it", "its", "they", "their",
+    "please", "what", "whats", "whatsis"
+  ],
+  "topics": [
+    {
+      "name": "fuel",
+      "trigger_words": ["fuel", "petrol", "octane", "ron", "unleaded", "gasoline"],
+      "related_words": ["fuel", "petrol", "octane", "ron", "unleaded", "gasoline"],
+      "section_headings": ["FUEL RECOMMENDATION", "FUEL FILLER CAP", "FUEL TANK", "IMPROVING FUEL ECONOMY", "CATALYTIC CONVERTER"]
+    },
+    {
+      "name": "tyre",
+      "trigger_words": ["tyre", "tire", "tyres", "tires", "pressure"],
+      "related_words": ["tyre", "tire", "tyres", "tires", "pressure", "wheel", "inflation"],
+      "section_headings": ["TYRES", "TYRE CHANGING TOOLS", "WHEEL AND SUSPENSION"]
+    },
+    {
+      "name": "oil",
+      "trigger_words": ["oil", "engine oil"],
+      "related_words": ["oil", "engine oil", "oil filter", "engine oil and filter"],
+      "section_headings": ["ENGINE OIL AND FILTER", "ENGINE OIL", "GEAR OIL"]
+    },
+    {
+      "name": "wheel",
+      "trigger_words": ["flat", "jack", "wheel", "spare", "change"],
+      "related_words": ["flat", "jack", "wheel", "spare", "changing wheels", "jacking instructions", "tyre", "tire"],
+      "section_headings": ["CHANGING WHEELS", "JACKING INSTRUCTIONS", "TYRE CHANGING TOOLS", "EMERGENCY SERVICE"]
+    }
+  ],
+  "details": [
+    {
+      "name": "type",
+      "words": ["type", "recommendation", "grade", "petrol", "octane", "ron", "unleaded", "specified", "api", "sae"]
+    },
+    {
+      "name": "capacity",
+      "words": ["capacity", "litre", "liter", "l", "gallon", "size", "how much"]
+    },
+    {
+      "name": "pressure",
+      "words": ["pressure", "inflate", "inflation", "psi", "kg/cm2", "bar", "cold"]
+    },
+    {
+      "name": "how_to",
+      "words": ["how", "change", "replace", "procedure", "steps", "instructions"]
+    }
+  ]
+}

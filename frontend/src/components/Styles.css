@@ -1,0 +1,711 @@
+/* Car Selection */
+.car-selection {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.selection-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.selection-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 1.125rem;
+}
+
+/* Search Box */
+.search-box {
+  margin-bottom: 2rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-size: 1.125rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+/* Manual List */
+.manual-list {
+  margin-bottom: 3rem;
+}
+
+.manual-list h2 {
+  font-size: 1.5rem;
+  color: #111827;
+  margin-bottom: 1.5rem;
+}
+
+.manual-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.manual-card:hover {
+  border-color: #6366f1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.manual-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.manual-market {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.manual-meta {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.no-results {
+  text-align: center;
+  color: #6b7280;
+  padding: 3rem;
+}
+
+/* Select Button */
+.select-btn {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.select-btn:hover {
+  background: #5558e3;
+}
+
+/* Upload Section */
+.upload-section {
+  background: linear-gradient(135deg, #f5f7ff 0%, #f0f4ff 100%);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.upload-cta h2 {
+  font-size: 1.5rem;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.upload-cta p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.upload-btn {
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.primary {
+  background: #6366f1;
+  color: white;
+}
+
+.primary:hover {
+  background: #5558e3;
+  transform: translateY(-2px);
+}
+
+/* Manual Upload Form */
+.manual-upload {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.upload-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.upload-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 1.125rem;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.required {
+  color: #ef4444;
+  margin-left: 0.25rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.875rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #6366f1;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.file-upload-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.file-upload-group label {
+  font-weight: 500;
+  color: #111827;
+}
+
+.file-upload-btn {
+  padding: 0.875rem;
+  background: #f3f4f6;
+  border: 2px dashed #9ca3af;
+  border-radius: 0.5rem;
+  color: #4b5563;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.file-upload-btn:hover {
+  background: #e5e7eb;
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.remove-file-btn {
+  padding: 0.5rem 1rem;
+  background: #fee2e2;
+  border: none;
+  border-radius: 0.375rem;
+  color: #ef4444;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.file-info {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.upload-submit-btn {
+  padding: 1rem;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.upload-submit-btn[disabled] {
+  background: #e5e7eb;
+  cursor: not-allowed;
+  color: #9ca3af;
+}
+
+.upload-submit-btn:hover:not([disabled]) {
+  background: #5558e3;
+}
+
+/* Chat Interface */
+.chat-container {
+  max-width: 900px;
+  margin: 0 auto;
+  height: calc(100vh - 4rem);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  margin-bottom: 1.5rem;
+}
+
+.chat-header h1 {
+  font-size: 1.75rem;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.manual-info {
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+.messages-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.no-messages {
+  text-align: center;
+  color: #6b7280;
+  padding: 3rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.no-messages p {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+}
+
+.suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.message {
+  max-width: 80%;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message.user {
+  background: #6366f1;
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 0.25rem;
+}
+
+.message.assistant {
+  background: #f3f4f6;
+  color: #111827;
+  align-self: flex-start;
+  border-bottom-left-radius: 0.25rem;
+}
+
+.message-content {
+  line-height: 1.6;
+}
+
+.message-content.loading {
+  display: flex;
+  gap: 0.375rem;
+  padding: 0.5rem;
+}
+
+.message-content.loading .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background: currentColor;
+  border-radius: 50%;
+  animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.message-content.loading .dot:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.message-content.loading .dot:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+/* Chat Input Area */
+.chat-input-area {
+  display: flex;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 2px solid #e5e7eb;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 0.875rem 1.25rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 2rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.chat-input:focus {
+  border-color: #6366f1;
+}
+
+.send-btn {
+  padding: 0.875rem 1.5rem;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.send-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.send-btn:hover:not([disabled]) {
+  background: #5558e3;
+}
+
+/* Pdf Viewer Overlay */
+.pdf-viewer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.pdf-iframe {
+  width: 90vw;
+  height: 90vh;
+  max-width: 1400px;
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.pdf-loading {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: white;
+}
+
+.pdf-loading p {
+  font-size: 1.125rem;
+}
+
+.close-pdf {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  width: 3rem;
+  height: 3rem;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1001;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-pdf:hover {
+  background: #dc2626;
+}
+
+/* Dark mode overrides */
+@media (prefers-color-scheme: dark) {
+  .selection-header h1,
+  .upload-header h1,
+  .chat-header h1 {
+    color: white;
+  }
+
+  .subtitle,
+  .manual-market,
+  .manual-meta,
+  .manual-list h2,
+  .upload-cta h2,
+  .form-group label {
+    color: #e5e7eb;
+  }
+
+  .select-btn {
+    background: #6366f1;
+  }
+
+  .manual-card {
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  .manual-title {
+    color: white;
+  }
+
+  .manual-title,
+  .manual-title,
+  .manual-market,
+  .upload-section {
+    color: white;
+  }
+
+  .upload-section {
+    background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+  }
+
+  .upload-btn.primary {
+    background: #6366f1;
+  }
+
+  .upload-btn.primary:hover {
+    background: #5558e3;
+  }
+
+  .upload-form {
+    color: white;
+  }
+
+  .form-group input,
+  .form-group select,
+  .file-upload-btn {
+    background: #374151;
+    border-color: #4b5563;
+    color: white;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: #6366f1;
+  }
+
+  .search-input {
+    background: white;
+    border-color: #d1d5db;
+    color: black;
+  }
+
+  .search-input:focus {
+    border-color: #6366f1;
+  }
+
+  .message.assistant {
+    background: #1f2937;
+    color: white;
+  }
+
+  .no-messages {
+    background: #1f2937;
+  }
+
+  .open-pdf-btn {
+    background: rgba(255, 255, 255, 0.95);
+  }
+
+  html.prefers-color-scheme {
+    --bg: #111827;
+    --text: white;
+  }
+
+  .pdf-viewer-overlay {
+    background: rgba(0, 0, 0, 0.98);
+  }
+
+  .pdf-iframe {
+    background: white;
+  }
+
+  .pdf-loading {
+    color: white;
+  }
+
+  a.pdf-link {
+    color: #6366f1;
+  }
+
+  a.pdf-link:hover {
+    text-decoration: underline;
+  }
+
+  a.pdf-link.scroll {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  a.pdf-link.scroll span {
+    margin-left: 0.25rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .selection-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .subtitle,
+  .messages-list {
+    font-size: 1rem;
+  }
+
+  .manual-card {
+    padding: 1rem;
+  }
+
+  .manual-title {
+    font-size: 1.125rem;
+  }
+
+  .upload-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .upload-section {
+    padding: 1.5rem;
+  }
+
+  .upload-cta {
+    font-size: 0.875rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-container {
+    max-width: 100%;
+  }
+
+  .message {
+    max-width: 90%;
+  }
+
+  .chat-input-area {
+    flex-direction: column;
+  }
+
+  .send-btn {
+    width: 100%;
+  }
+
+  .pdf-viewer-overlay {
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .pdf-iframe {
+    width: 95vw;
+    height: 95vh;
+  }
+
+  .close-pdf {
+    top: 1rem;
+    right: 1rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.25rem;
+  }
+
+  a.pdf-link {
+    font-size: 0.875rem;
+  }
+
+  a.pdf-link.scroll {
+    font-size: 0.875rem;
+  }
+
+  :root {
+    --bg: white;
+    --text: black;
+  }
+
+  html.prefers-color-scheme {
+    --bg: #111827;
+    --text: white;
+  }
+}

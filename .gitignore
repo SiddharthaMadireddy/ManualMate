@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# SQLite / databases
+*.db
+*.sqlite
+*.sqlite3
+doc_ids.json
+uploads/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/server.log
+
+# Test artifacts
+test_managers.db
+
+# Coverage
+htmlcov/
+.coverage
+.pytest_cache/
