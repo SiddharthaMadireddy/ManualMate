@@ -95,6 +95,27 @@ curl http://127.0.0.1:8000/manuals
 | Manual upload form | ✅ Built |
 | PDF viewer overlay | ✅ Built |
 
+## What's new in v0.1.1
+
+Bug fixes to the rule-based question processor (`app/question_processor.py` and `app/question_rules.json`):
+
+| Fix | Description |
+|---|---|
+| Multi-word topics as single units | `engine oil`, `gear oil`, `brake fluid`, `tyre pressure`, `fuel tank` are treated as single tokens so they are not split and wrongly matched (e.g. `engine oil` no longer matches gear oil, seat belts, or warning lights). |
+| Specification keywords | `kind`/`type`/`grade`/`which`/`to be used` now map to specification words (`specified`, `recommended`, `classification`, `viscosity`). |
+| No `that detail` placeholder | Fallback answers never show the placeholder `that detail`. |
+| Best 1-2 sentences + Show more | Only the best 1-2 whole sentences are shown, then section title and page number, plus a `Show more` indicator. Sentences are never cut mid-way. |
+| Clean fallback | When nothing matches well, says so in one line and suggests up to 3 section names — never dumps whole sections. |
+| Tyre pressure values | Looks for actual pressure values in tables/specifications (e.g. `2.3 kg/cm2` in SPECIFICATIONS, p.108); if none exist, says so. |
+| Page-number verification | Each page number is best-effort verified against the source PDF so it opens the correct page. |
+
+Verified queries:
+- `what kind of engine oil to be used` → API SF, SG or SH — ENGINE OIL AND FILTER, p.72
+- `which gear oil` → API GL-4 SAE gear oil — GEAR OIL, p.75
+- `tyre pressure` → 2.3 kg/cm2 — SPECIFICATIONS, p.108
+- `fuel type` → Unleaded petrol, RON 87+ — FUEL RECOMMENDATION, p.2
+
+
 ### Tested with
 
 The Suzuki Wagon R 2020 Owner Manual was successfully:
