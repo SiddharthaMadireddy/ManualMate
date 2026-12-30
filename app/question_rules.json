@@ -5,26 +5,50 @@
     "should", "may", "might", "must", "will", "to", "of", "in", "for",
     "on", "at", "by", "from", "with", "about", "into", "through",
     "me", "my", "we", "our", "you", "your", "it", "its", "they", "their",
-    "please", "what", "whats", "whatsis"
+    "please", "what", "whats", "whatsis", "tell", "me", "about"
   ],
   "topics": [
     {
       "name": "fuel",
       "trigger_words": ["fuel", "petrol", "octane", "ron", "unleaded", "gasoline"],
-      "related_words": ["fuel", "petrol", "octane", "ron", "unleaded", "gasoline"],
+      "related_words": ["fuel", "petrol", "octane", "ron", "unleaded", "gasoline", "fuel tank"],
       "section_headings": ["FUEL RECOMMENDATION", "FUEL FILLER CAP", "FUEL TANK", "IMPROVING FUEL ECONOMY", "CATALYTIC CONVERTER"]
     },
     {
       "name": "tyre",
-      "trigger_words": ["tyre", "tire", "tyres", "tires", "pressure"],
-      "related_words": ["tyre", "tire", "tyres", "tires", "pressure", "wheel", "inflation"],
+      "trigger_words": ["tyre", "tire", "tyres", "tires"],
+      "related_words": ["tyre", "tire", "tyres", "tires", "wheel", "inflation", "pressure"],
       "section_headings": ["TYRES", "TYRE CHANGING TOOLS", "WHEEL AND SUSPENSION"]
     },
     {
-      "name": "oil",
-      "trigger_words": ["oil", "engine oil"],
-      "related_words": ["oil", "engine oil", "oil filter", "engine oil and filter"],
-      "section_headings": ["ENGINE OIL AND FILTER", "ENGINE OIL", "GEAR OIL"]
+      "name": "engine oil",
+      "trigger_words": ["engine oil"],
+      "related_words": ["engine oil", "oil", "engine oil and filter"],
+      "section_headings": ["ENGINE OIL AND FILTER", "ENGINE OIL"]
+    },
+    {
+      "name": "gear oil",
+      "trigger_words": ["gear oil"],
+      "related_words": ["gear oil", "oil"],
+      "section_headings": ["GEAR OIL"]
+    },
+    {
+      "name": "brake fluid",
+      "trigger_words": ["brake fluid"],
+      "related_words": ["brake fluid"],
+      "section_headings": []
+    },
+    {
+      "name": "tyre pressure",
+      "trigger_words": ["tyre pressure"],
+      "related_words": ["tyre pressure", "tyre pressures", "pressure", "inflate", "inflation"],
+      "section_headings": ["TYRES", "SPECIFICATIONS", "WHEEL AND SUSPENSION"]
+    },
+    {
+      "name": "fuel tank",
+      "trigger_words": ["fuel tank"],
+      "related_words": ["fuel tank", "fuel"],
+      "section_headings": ["FUEL TANK", "FUEL RECOMMENDATION"]
     },
     {
       "name": "wheel",
@@ -36,7 +60,7 @@
   "details": [
     {
       "name": "type",
-      "words": ["type", "recommendation", "grade", "petrol", "octane", "ron", "unleaded", "specified", "api", "sae"]
+      "words": ["type", "kind", "grade", "which", "used", "recommendation", "petrol", "octane", "ron", "unleaded", "specified", "api", "sae", "classification", "viscosity"]
     },
     {
       "name": "capacity",
